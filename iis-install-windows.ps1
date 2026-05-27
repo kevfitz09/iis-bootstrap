@@ -1,2 +1,1 @@
-import-module servermanager
-add-windowsfeature web-server -includeallsubfeatures
+Install-WindowsFeature -Name Web-Server -IncludeManagementTools
